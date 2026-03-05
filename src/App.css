@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 400;
+   font-family: var(--roboto);
+}
+ul{
+  margin: 0;
+  padding: 0;
+}
+ul li{
+   list-style: none;
+}
+a:hover{
+  text-decoration: none;
+}
+:root{
+  /* color */
+  --baseColor: #fe7150;
+  --headColor: #233d63;
+  --bgColor: #f5f6fb;
+  --btn: #fee9e4;
+  --socialC: #dfe9fa;
+  --sociaC2: #fcdee6;
+  --iconBg: #2a3747;
+  --linear: linear-gradient(90deg, #ff7d59 0%, #ff6a49 100%);
+  --blogBtn: #00aefe;
+  --footerBg: linear-gradient(90deg, #f5f6fb 0% , #f5f6fb 100%);
+  /* font family */
+  --roboto: "Roboto", sans-serif;
+  --poppins: "Poppins", sans-serif;
+}
+
+/* from input */
+.form_group{
+  position: relative;
+  margin-top: 20px;
+}
+.from_input{
+  width: 100%;
+  font-size: 16px;
+  font-weight: 400;
+  text-transform: capitalize;
+  color: #2a3747;
+  outline:none;
+  padding: 10px;
+  border: 1px solid #a0a0a0;
+  transition: all 0.3s ease;
+}
+.from_input::placeholder{
+  color: transparent;
+}
+.flotingInput{
+   position: absolute;
+   top:10px;
+   left: 15px;
+   pointer-events: none;
+   background-color: transparent;
+   transition: all 0.3s ease;
+}
+.from_input:focus ~ .flotingInput,
+.from_input:not(:placeholder-shown) ~ .flotingInput{
+    font-size: 14px;
+    top: -10px;
+    left: -5px;
+    color: orangered;
+    background: linear-gradient(90deg, orangered, purple);
+    -webkit-text-fill-color: transparent;
+    -webkit-background-clip: text;
+}
+.from_input:focus{
+    background:linear-gradient(90deg, orangered, purple);
+    background-repeat: no-repeat;
+    background-size: 100% 1px;
+    background-position: 0% 100%;
+}
+#homeSec button{
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    padding: 9px 20px;
+}
+/* respnsive start here */
+@media (max-width: 992px){
+  #homeSec .banner_caption h1{
+    font-size: 32px;
+    line-height: 42px;
+  }
+  .navbar-toggler:focus{
+     box-shadow: none !important;
+     outline: none !important;
+  }
+  #header img{
+      width: 415px;
+      margin-left: -106px !important;
+  }
+  #homeSec {
+    padding: 20px 0 20px 0;
+  }
+  .banner_img{
+    display: none;
+  }
+  #featureSec{
+    padding-top: 40px;
+  }
+  #featureSec .feature_head h2{
+    font-size: 28px;
+    width: 100%;
+  }
+}

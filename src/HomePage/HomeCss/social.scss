@@ -1,0 +1,90 @@
+#socialSec {
+    overflow: hidden;
+    position: relative;
+
+    .row {
+        margin: 0;
+        padding: 0;
+
+        .col-lg-6:first-child {
+            margin: 0;
+            padding: 0;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            top: -30px;
+            left: -5px;
+            object-fit: cover;
+            bottom: 0;
+        }
+
+        .social_info {
+            margin-top: 100px;
+            padding-left: 40px;
+            padding-right: 80px;
+
+            h4 {
+                font-size: 18px;
+                font-weight: 600;
+                color: var(--baseColor);
+                text-transform: capitalize;
+                font-family: var(--roboto);
+            }
+
+            h2 {
+                font-size: 42px;
+                font-weight: 600;
+                color: var(--headColor);
+                padding-bottom: 15px;
+                font-family: var(--poppins);
+                margin-top: 15px;
+            }
+
+            p {
+                font-size: 16px;
+                line-height: 26px;
+                font-weight: 500;
+                color: #818181;
+                font-family: var(--roboto);
+                margin-top: 10px;
+            }
+
+            button {
+                margin-top: 15px;
+            }
+        }
+    }
+}
+
+// default 
+#socialSec #desktop_View {
+    display: flex;
+}
+
+#socialSec #mobile_view {
+    display: none;
+}
+
+@media (max-width:991px) {
+   #socialSec #desktop_View {
+        display: none;
+    }
+
+   #socialSec #mobile_view {
+        display: block;
+    }
+    #socialSec .row img{
+        top: 0;
+    }
+    #socialSec .row .social_info {
+    margin-top: 0;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+#socialSec .row .social_info h2{
+    font-size: 28px;
+}
+}

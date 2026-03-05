@@ -1,0 +1,23 @@
+#brandSec {
+    padding: 60px 0;
+
+    div {
+        img {
+            display: flex !important;
+            justify-content: center !important;
+            align-items: center !important;
+            width: 60%;
+            height: 100%;
+        }
+    }
+}
+
+// responsive
+@media (max-width:992px) {
+    #brandSec {
+        padding: 0px 0;
+    }
+    #brandSec div img{
+        width: 82%;
+    }
+}
